@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Wissal Lamris — Ingénieure IA et Data Science">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#5C1A30"/>
+      <stop offset="100%" stop-color="#3A0F1E"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0%" stop-color="#B8914A"/>
+      <stop offset="50%" stop-color="#E8CF94"/>
+      <stop offset="100%" stop-color="#B8914A"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0%" stop-color="#FFF6DD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF6DD" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFF6DD" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lineClip"><rect x="470" y="246" width="260" height="3"/></clipPath>
+    <style>
+      .shine { animation: move 4s ease-in-out infinite; }
+      @keyframes move { 0% { transform: translateX(-120px); } 100% { transform: translateX(300px); } }
+      .star { animation: twinkle 3.5s ease-in-out infinite; }
+      .s2 { animation-delay: 1.2s; } .s3 { animation-delay: 2.4s; }
+      @keyframes twinkle { 0%,100% { opacity: .25; } 50% { opacity: .9; } }
+      .fade { animation: fadein 1.6s ease-out both; }
+      @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+  </defs>
+
+  <!-- fond -->
+  <rect width="1200" height="340" rx="14" fill="url(#bg)"/>
+
+  <!-- double cadre doré -->
+  <rect x="18" y="18" width="1164" height="304" rx="6" fill="none" stroke="#C9A45C" stroke-width="1.2"/>
+  <rect x="26" y="26" width="1148" height="288" rx="4" fill="none" stroke="#C9A45C" stroke-width="0.5" opacity="0.6"/>
+
+  <!-- ornements d'angle -->
+  <g stroke="#C9A45C" stroke-width="1" fill="none" opacity="0.9">
+    <path d="M40 70 L40 40 L70 40"/><path d="M48 62 L48 48 L62 48"/>
+    <path d="M1160 70 L1160 40 L1130 40"/><path d="M1152 62 L1152 48 L1138 48"/>
+    <path d="M40 270 L40 300 L70 300"/><path d="M48 278 L48 292 L62 292"/>
+    <path d="M1160 270 L1160 300 L1130 300"/><path d="M1152 278 L1152 292 L1138 292"/>
+  </g>
+
+  <!-- constellation discrète (clin d'œil aux réseaux de neurones) -->
+  <g stroke="#C9A45C" stroke-width="0.6" opacity="0.35">
+    <line x1="120" y1="110" x2="190" y2="150"/><line x1="190" y1="150" x2="150" y2="220"/>
+    <line x1="190" y1="150" x2="260" y2="120"/><line x1="260" y1="120" x2="300" y2="200"/>
+    <line x1="150" y1="220" x2="300" y2="200"/>
+    <line x1="1080" y1="110" x2="1010" y2="150"/><line x1="1010" y1="150" x2="1050" y2="220"/>
+    <line x1="1010" y1="150" x2="940" y2="120"/><line x1="940" y1="120" x2="900" y2="200"/>
+    <line x1="1050" y1="220" x2="900" y2="200"/>
+  </g>
+  <g fill="#E8CF94">
+    <circle class="star" cx="120" cy="110" r="2.2"/><circle class="star s2" cx="190" cy="150" r="2.6"/>
+    <circle class="star s3" cx="150" cy="220" r="2"/><circle class="star" cx="260" cy="120" r="2"/>
+    <circle class="star s2" cx="300" cy="200" r="2.4"/>
+    <circle class="star s3" cx="1080" cy="110" r="2.2"/><circle class="star" cx="1010" cy="150" r="2.6"/>
+    <circle class="star s2" cx="1050" cy="220" r="2"/><circle class="star s3" cx="940" cy="120" r="2"/>
+    <circle class="star" cx="900" cy="200" r="2.4"/>
+  </g>
+
+  <g class="fade">
+    <!-- monogramme -->
+    <g transform="translate(600 78) rotate(45)">
+      <rect x="-24" y="-24" width="48" height="48" fill="none" stroke="url(#gold)" stroke-width="1.4"/>
+      <rect x="-19" y="-19" width="38" height="38" fill="none" stroke="#C9A45C" stroke-width="0.5" opacity="0.7"/>
+    </g>
+    <text x="600" y="85" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#E8CF94" letter-spacing="1">WL</text>
+
+    <!-- nom -->
+    <text x="600" y="172" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60" fill="#F3E3C3" letter-spacing="10">WISSAL LAMRIS</text>
+
+    <!-- sous-titre -->
+    <text x="600" y="215" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#C9A45C" letter-spacing="6">INGÉNIEURE IA &amp; DATA SCIENCE</text>
+
+    <!-- ligne dorée avec reflet -->
+    <rect x="470" y="246" width="260" height="1.5" fill="url(#gold)"/>
+    <g clip-path="url(#lineClip)">
+      <rect class="shine" x="470" y="244" width="80" height="6" fill="url(#shine)"/>
+    </g>
+    <g transform="translate(600 247) rotate(45)"><rect x="-4" y="-4" width="8" height="8" fill="#E8CF94"/></g>
+
+    <!-- devise -->
+    <text x="600" y="285" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#E6D3B3">Transformer les données en décisions, et les idées en systèmes intelligents</text>
+  </g>
+</svg>
